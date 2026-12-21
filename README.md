@@ -1,5 +1,7 @@
 <p align="center">
-  <img width="100%" src="./assets/hero.svg" alt="keith — uni-app 小程序与 H5 开发工程师（keithOS 复古 CRT 终端横幅：左侧像素仓鼠，右侧终端输出 whoami）" />
+  <picture>
+    <img width="100%" src="./assets/hero.svg" alt="keith — uni-app 小程序与 H5 开发工程师（keithOS 复古 CRT 终端横幅：左侧像素仓鼠，右侧终端输出 whoami）" />
+  </picture>
 </p>
 
 <p align="center">
