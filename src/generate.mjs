@@ -14,7 +14,7 @@ const SELF = fileURLToPath(import.meta.url);
 const OUT = path.resolve(path.dirname(SELF), '../assets/opart.svg');
 
 const SANS = "Inter,'Segoe UI','Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif";
-const MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace";
+const CJK = "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif";
 
 const CX = 430, CY = 282;
 const BX = CX + 22, BY = CY - 12;
@@ -55,7 +55,7 @@ const innerD = rr(IX, IY, IW, IH, IRX);
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="g-t g-d">
 <title id="g-t">KEITH — Liquid Glass Moiré (Deep Refraction)</title>
-<desc id="g-d">Original warm-ivory and ink optical moire rings flow beneath a deep liquid-glass droplet plaque. Thick beveled edges magnify and bend the moving rings at 1.3x while the semi-clear frosted center lets blurred wave motion breathe beneath crisp KEITH lettering.</desc>
+<desc id="g-d">Original warm-ivory and ink optical moire rings flow beneath a deep liquid-glass droplet plaque. Thick beveled edges magnify and bend the moving rings at 1.3x while the semi-clear frosted center lets blurred wave motion breathe beneath crisp KEITH lettering and the motto "Stay curious. Make it real."</desc>
 <defs>
   <g id="bgScene">
     <rect width="1200" height="600" fill="#f5f1e8"/>
@@ -132,11 +132,8 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" v
     50%{transform:translate(4px,6px) scale(1.022)}
     100%{transform:translate(24px,14px) scale(1.048)}
   }
-  .pulseBar{transform-origin:0 50%;transform-box:fill-box;animation:bar 16s ease-in-out infinite alternate}
-  @keyframes bar{0%{transform:scaleX(0.25)}100%{transform:scaleX(1)}}
   @media (prefers-reduced-motion:reduce){
     .ringsB{animation:none!important;transform:translate(9px,5px) scale(1.018)}
-    .pulseBar{animation:none!important;transform:scaleX(0.72)}
   }
 </style>
 
@@ -185,10 +182,9 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" v
 
 <!-- Crisp typography floating on the glass face -->
 <text x="92" y="${PY + 120}" font-family="${SANS}" font-size="120" font-weight="900" letter-spacing="-4" fill="#111111">KEITH</text>
-<text x="1104" y="${PY + 56}" text-anchor="end" font-family="${SANS}" font-size="24" font-weight="600" fill="#111111">Made of lines, waves &amp; code.</text>
-<text x="1104" y="${PY + 89}" text-anchor="end" font-family="${MONO}" font-size="11.5" letter-spacing="1.4" fill="#3f3d38">MOIRÉ INTERFERENCE · 2×104 RINGS · 8.8 / 10.1 PX</text>
-<rect x="902" y="${PY + 114}" width="202" height="4" rx="2" fill="#111111" opacity="0.16"/>
-<rect class="pulseBar" x="902" y="${PY + 114}" width="202" height="4" rx="2" fill="#111111" opacity="0.8"/>
+<text id="mottoEn" x="676" y="${PY + 70}" font-family="${SANS}" font-size="30" font-weight="700" letter-spacing="-0.3" fill="#111111">Stay curious. Make it real.</text>
+<text id="mottoZh" x="676" y="${PY + 106}" font-family="${CJK}" font-size="20" font-weight="400" letter-spacing="1" fill="#2a2926">保持好奇，把东西真正做出来。</text>
+<rect id="mottoRule" x="676" y="${PY + 128}" width="354.5" height="1.6" rx="0.8" fill="#111111" opacity="0.25"/>
 </svg>
 `;
 
